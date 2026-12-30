@@ -645,6 +645,94 @@
   "id": "churro-hawaiian-roll-french-toast-bites"
  },
  {
+  "added": 1798661582159,
+  "cook": 15,
+  "course": "Main",
+  "ingredients": [
+   {
+    "item": "dried elbow pasta",
+    "note": "",
+    "q": 1,
+    "unit": "lb"
+   },
+   {
+    "item": "unsalted butter",
+    "note": "",
+    "q": 0.5,
+    "unit": "cup"
+   },
+   {
+    "item": "all purpose flour",
+    "note": "",
+    "q": 0.5,
+    "unit": "cup"
+   },
+   {
+    "item": "whole milk",
+    "note": "",
+    "q": 1.5,
+    "unit": "cup"
+   },
+   {
+    "item": "half and half",
+    "note": "",
+    "q": 2.5,
+    "unit": "cup"
+   },
+   {
+    "item": "shredded medium sharp cheddar cheese",
+    "note": "divided (measured after shredding)",
+    "q": 4,
+    "unit": "cup"
+   },
+   {
+    "item": "shredded Gruyere cheese",
+    "note": "divided (measured after shredding)",
+    "q": 2,
+    "unit": "cup"
+   },
+   {
+    "item": "salt",
+    "note": "",
+    "q": 0.5,
+    "unit": "tbsp"
+   },
+   {
+    "item": "black pepper",
+    "note": "",
+    "q": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "paprika",
+    "note": "",
+    "q": 0.25,
+    "unit": "tsp"
+   }
+  ],
+  "notes": "The official page's own text did not appear in the search results. The ingredient amounts come from several copies of this same recipe, all with matching amounts. One copy of the contest-winning version of the post lists smoked paprika instead of plain paprika. Prep time of 20 minutes, cook time of 15 minutes and 8 servings come from a copy. Total time is 35 minutes. Course and occasions are my own labels.",
+  "occasions": [
+   "Thanksgiving",
+   "Family dinner"
+  ],
+  "prep": 20,
+  "servings": 8,
+  "source": "The Chunky Chef (thechunkychef.com)",
+  "steps": [
+   "Preheat the oven to 325 degrees F and grease a 3 qt (9x13 inch) baking dish. Set it aside.",
+   "Bring a large pot of salted water to a boil. Cook the pasta for 1 minute less than the package directs for al dente. Drain it and drizzle with a little olive oil so it doesn't stick.",
+   "While the water heats, shred the cheeses and toss them together. Divide them into three piles: about 3 cups for the sauce, 1 1/2 cups for the inner layer and 1 1/2 cups for the topping.",
+   "Melt the butter in a large saucepan over medium heat. Sprinkle in the flour and whisk to combine.",
+   "Make the cheese sauce, stirring in another 1 1/2 cups of cheese until completely melted and smooth. The steps for adding the milk, half and half and seasonings were not visible.",
+   "In a large bowl, combine the drained pasta with the cheese sauce and stir until fully coated.",
+   "Layer the mac and cheese in the dish with the 1 1/2 cups of inner-layer cheese. The exact layering steps were not visible.",
+   "Sprinkle the top with the last 1 1/2 cups of cheese. Bake for 15 minutes, until bubbly and lightly golden brown."
+  ],
+  "title": "Creamy Homemade Baked Mac and Cheese",
+  "url": "https://www.thechunkychef.com/wprm_print/creamy-homemade-baked-mac-and-cheese",
+  "id": "creamy-homemade-baked-mac-and-cheese-3z48"
+ },
+ {
   "added": 1798553200000,
   "cook": 75,
   "course": "Side",
@@ -923,6 +1011,103 @@
   "title": "Grilled vegetable quesadillas with goat cheese and pesto",
   "url": "https://domesticate-me.com/grilled-vegetable-quesadilla/",
   "id": "grilled-vegetable-quesadillas"
+ },
+ {
+  "added": 1798661838537,
+  "cook": 0,
+  "course": "Sauce",
+  "ingredients": [
+   {
+    "item": "mayonnaise",
+    "note": "",
+    "q": 1,
+    "unit": "cup"
+   },
+   {
+    "item": "Dijon mustard",
+    "note": "",
+    "q": 2,
+    "unit": "tbsp"
+   },
+   {
+    "item": "whole grain mustard",
+    "note": "",
+    "q": 2,
+    "unit": "tsp"
+   },
+   {
+    "item": "fresh lemon juice",
+    "note": "",
+    "q": 2,
+    "unit": "tsp"
+   },
+   {
+    "item": "chopped fresh Italian parsley",
+    "note": "",
+    "q": 2,
+    "unit": "tsp"
+   },
+   {
+    "item": "chopped fresh dill",
+    "note": "",
+    "q": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "Slap Your Mama Hot Sauce",
+    "note": "or more to taste",
+    "q": 2,
+    "unit": "tsp"
+   },
+   {
+    "item": "garlic cloves",
+    "note": "minced",
+    "q": 2,
+    "unit": ""
+   },
+   {
+    "item": "capers",
+    "note": "drained, rinsed, and coarsely chopped",
+    "q": 2,
+    "unit": "tsp"
+   },
+   {
+    "item": "Worcestershire sauce",
+    "note": "",
+    "q": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "smoked paprika",
+    "note": "",
+    "q": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "cayenne pepper",
+    "note": "",
+    "q": 1,
+    "unit": "pinch"
+   },
+   {
+    "item": "Salt and black pepper",
+    "note": "to taste",
+    "q": null,
+    "unit": ""
+   }
+  ],
+  "notes": "Yield is 1¼ cups. It is a cold, no-cook sauce (cook time listed as 0 minutes). The page describes it as good with fish, crab cakes, hush puppies and other finger foods. A related Mary's Delishes recipe for crab cake bites says to refrigerate the sauce for 2 to 3 hours before serving, but that was not confirmed on this recipe's own page.",
+  "occasions": [
+   "Mardi Gras",
+   "Party appetizer"
+  ],
+  "prep": 0,
+  "servings": 4,
+  "source": "Mary DiSomma, Mary's Delishes (marysdelishes.com)",
+  "steps": [],
+  "title": "Homemade Remoulade Sauce",
+  "url": "https://marysdelishes.com/blogs/recipes/marys-homemade-remoulade-sauce",
+  "id": "homemade-remoulade-sauce-7yt6"
  },
  {
   "added": 1798565894725,

@@ -1,0 +1,2320 @@
+[
+ {
+  "added": 1798553900000,
+  "cook": 40,
+  "course": "Main",
+  "image": "photos/boursin-chicken-meatballs-asparagus-orzo.jpg",
+  "ingredients": [
+   {
+    "aisle": "Meat and seafood",
+    "group": "Meatballs",
+    "item": "ground chicken",
+    "note": "",
+    "q": 1,
+    "unit": "lb"
+   },
+   {
+    "group": "Meatballs",
+    "item": "large egg",
+    "note": "",
+    "q": 1,
+    "unit": ""
+   },
+   {
+    "aisle": "Dairy and eggs",
+    "group": "Meatballs",
+    "item": "garlic and herb Boursin cheese",
+    "note": "5.3 oz round",
+    "q": 1,
+    "unit": ""
+   },
+   {
+    "group": "Meatballs",
+    "item": "lemon",
+    "note": "zested; save it to juice for the orzo",
+    "q": 1,
+    "unit": ""
+   },
+   {
+    "group": "Meatballs",
+    "item": "fresh basil",
+    "note": "finely minced",
+    "q": 1,
+    "unit": "tbsp"
+   },
+   {
+    "aisle": "Pantry",
+    "group": "Meatballs",
+    "item": "Italian breadcrumbs",
+    "note": "",
+    "q": 0.5,
+    "unit": "cup"
+   },
+   {
+    "group": "Meatballs",
+    "item": "kosher salt",
+    "note": "",
+    "q": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "group": "Meatballs",
+    "item": "Italian seasoning",
+    "note": "",
+    "q": 1,
+    "unit": "tsp"
+   },
+   {
+    "group": "Meatballs",
+    "item": "olive oil",
+    "note": "",
+    "q": 1,
+    "unit": "tbsp"
+   },
+   {
+    "group": "Orzo",
+    "item": "salted butter",
+    "note": "divided",
+    "q": 4,
+    "unit": "tbsp"
+   },
+   {
+    "group": "Orzo",
+    "item": "olive oil",
+    "note": "plus more to serve",
+    "q": 1,
+    "unit": "tbsp"
+   },
+   {
+    "group": "Orzo",
+    "item": "sweet onion",
+    "note": "small, finely chopped",
+    "q": 1,
+    "unit": ""
+   },
+   {
+    "group": "Orzo",
+    "item": "garlic",
+    "note": "finely chopped",
+    "q": 4,
+    "unit": "clove"
+   },
+   {
+    "aisle": "Pantry",
+    "group": "Orzo",
+    "item": "orzo",
+    "note": "uncooked",
+    "q": 1,
+    "unit": "cup"
+   },
+   {
+    "group": "Orzo",
+    "item": "chicken broth",
+    "note": "or vegetable or bone broth",
+    "q": 2,
+    "unit": "cup"
+   },
+   {
+    "group": "Orzo",
+    "item": "thin asparagus",
+    "note": "trimmed, finely chopped",
+    "q": 1,
+    "unit": "bunch"
+   },
+   {
+    "group": "Orzo",
+    "item": "milk",
+    "note": "",
+    "q": 1,
+    "unit": "cup"
+   },
+   {
+    "group": "Orzo",
+    "item": "Parmesan cheese",
+    "note": "freshly grated, plus more to serve",
+    "q": 1,
+    "unit": "cup"
+   },
+   {
+    "buy": false,
+    "group": "Orzo",
+    "item": "juice of the zested lemon",
+    "note": "use half",
+    "q": null,
+    "unit": ""
+   },
+   {
+    "group": "Orzo",
+    "item": "salt and black pepper",
+    "note": "to taste",
+    "q": null,
+    "unit": ""
+   }
+  ],
+  "notes": "If your asparagus is thick, shave it very thin so it cooks in time.",
+  "occasions": [
+   "Weeknight dinner"
+  ],
+  "prep": 10,
+  "servings": 4,
+  "source": "Grilled Cheese Social",
+  "steps": [
+   "Heat the oven to 400°F.",
+   "Mix everything for the meatballs except the oil. Roll into 1½-inch balls and set in a greased cast iron or oven-safe pan.",
+   "Drizzle with the oil and bake 25 to 30 minutes, until 165°F inside. Broil on high for the last 3 minutes if the tops need color.",
+   "Meanwhile, heat 1 tbsp oil and 2 tbsp of the butter in a lidded pan over medium. Cook the onion with a pinch of salt 4 to 5 minutes, then the garlic a few minutes more.",
+   "Stir in the orzo and broth. Once it simmers, set the lid slightly ajar and cook about 6 minutes.",
+   "Stir in the asparagus and milk, cover and cook 3 to 4 minutes, until both the orzo and asparagus are tender.",
+   "Off the heat, stir in the Parmesan, the rest of the butter and the juice of half the lemon. Season to taste.",
+   "Spoon into a wide bowl, top with the meatballs and finish with olive oil and Parmesan."
+  ],
+  "title": "Lemony Boursin chicken meatballs with cheesy asparagus orzo",
+  "url": "https://grilledcheesesocial.com/2024/09/06/boursin-chicken-meatballs-asparagus-orzo/",
+  "id": "boursin-chicken-meatballs-asparagus-orzo"
+ },
+ {
+  "added": 1798552800000,
+  "cook": 0,
+  "course": "Main",
+  "image": "photos/cacio-e-pepe.jpg",
+  "ingredients": [
+   {
+    "item": "spaghetti",
+    "note": "",
+    "q": 0.5,
+    "unit": "lb"
+   },
+   {
+    "buy": false,
+    "item": "pasta water",
+    "note": "boiling, saved from the pot",
+    "q": 1.5,
+    "unit": "cup"
+   },
+   {
+    "item": "black pepper",
+    "note": "coarsely ground, plus more to finish",
+    "q": 1,
+    "unit": "tbsp"
+   },
+   {
+    "item": "butter",
+    "note": "",
+    "q": 2,
+    "unit": "tbsp"
+   },
+   {
+    "item": "Pecorino Romano cheese",
+    "note": "grated, plus more to finish",
+    "q": 1.75,
+    "unit": "cup"
+   },
+   {
+    "group": "Parmesan bowls",
+    "item": "Parmesan cheese",
+    "note": "Parmigiano Reggiano, grated",
+    "q": 0.75,
+    "unit": "cup"
+   }
+  ],
+  "notes": "",
+  "occasions": [
+   "Weeknight dinner"
+  ],
+  "prep": 0,
+  "servings": 2,
+  "source": "Food Lover's Odyssey",
+  "steps": [
+   "For the bowls, spread a thin 6-inch circle of Parmesan in a slightly warm nonstick pan. Cook 3 to 4 minutes, until bubbling.",
+   "Drape it over an upturned bowl no taller than 2 inches, press in some folds and let it set. Repeat for the second bowl.",
+   "Cook the spaghetti in about 6 cups of well-salted water, usually 8 to 9 minutes in all.",
+   "About 3 minutes before it's done, heat 1½ cups of the pasta water with the butter and pepper in a wide pan.",
+   "Drain the pasta early, add it to the pan and toss until nearly all the liquid is absorbed.",
+   "Take it off the heat and quickly stir in the Pecorino, loosening with more pasta water if it clumps.",
+   "Serve in the Parmesan bowls with more cheese and pepper."
+  ],
+  "title": "Cacio e pepe alla Roma Sparita",
+  "url": "https://foodloversodyssey.com/2010/08/cacio-e-pepe-pasta-inspired-by-roma-sparita/",
+  "id": "cacio-e-pepe"
+ },
+ {
+  "added": 1798553900000,
+  "cook": 20,
+  "course": "Breakfast",
+  "image": "photos/carnivore-breakfast-pizza.jpg",
+  "ingredients": [
+   {
+    "group": "Flatbread",
+    "item": "large eggs",
+    "note": "",
+    "q": 3,
+    "unit": ""
+   },
+   {
+    "group": "Flatbread",
+    "item": "mozzarella cheese",
+    "note": "shredded",
+    "q": 1,
+    "unit": "cup"
+   },
+   {
+    "group": "Flatbread",
+    "item": "Greek yogurt",
+    "note": "whole fat",
+    "q": 0.75,
+    "unit": "cup"
+   },
+   {
+    "group": "Flatbread",
+    "item": "salt",
+    "note": "",
+    "q": 1,
+    "unit": "pinch"
+   },
+   {
+    "group": "Topping",
+    "item": "large eggs",
+    "note": "scrambled",
+    "q": 8,
+    "unit": ""
+   },
+   {
+    "group": "Topping",
+    "item": "Cheddar cheese",
+    "note": "shredded, for under and over the toppings",
+    "q": null,
+    "unit": ""
+   },
+   {
+    "group": "Topping",
+    "item": "bacon",
+    "note": "cooked, chopped",
+    "q": 5,
+    "unit": "slice"
+   },
+   {
+    "aisle": "Meat and seafood",
+    "group": "Topping",
+    "item": "ground sausage",
+    "note": "cooked",
+    "q": 0.3333,
+    "unit": "lb"
+   }
+  ],
+  "notes": "Makes one large flatbread. The post gives no serving count, so 4 is an estimate. The flatbread also works for wraps and sandwiches, and the poster credits it to lowcarbabode on YouTube.",
+  "occasions": [
+   "Low carb"
+  ],
+  "prep": 0,
+  "servings": 4,
+  "source": "Andrew 2.0 on X",
+  "steps": [
+   "Heat the oven to 420°F.",
+   "Mix the 3 eggs, yogurt and salt, then stir in the mozzarella evenly.",
+   "Spread the batter evenly on parchment and bake 20 minutes.",
+   "Cool about 5 minutes so the crust firms up.",
+   "Scatter on Cheddar, then the scrambled eggs, bacon and sausage, then more Cheddar.",
+   "Return to the oven a few minutes, until hot and melted."
+  ],
+  "title": "Carnivore breakfast pizza",
+  "url": "https://x.com/Andrew_The_PA/status/1726072755337019527",
+  "id": "carnivore-breakfast-pizza"
+ },
+ {
+  "added": 1798553900000,
+  "cook": 30,
+  "course": "Bread",
+  "image": "photos/carnivore-brioche-buns.jpg",
+  "ingredients": [
+   {
+    "item": "large eggs",
+    "note": "",
+    "q": 3,
+    "unit": ""
+   },
+   {
+    "item": "baking powder",
+    "note": "",
+    "q": 1,
+    "unit": "tbsp"
+   },
+   {
+    "aisle": "Baking and spices",
+    "item": "whole milk powder",
+    "note": "",
+    "q": 1.5,
+    "unit": "cup"
+   }
+  ],
+  "notes": "The post doesn't say how many buns it makes. One commenter made a single bun from 1 egg, ½ cup milk powder and 1 tsp baking powder, 19 minutes at 350°F, so this is counted as 3.",
+  "occasions": [
+   "Low carb"
+  ],
+  "prep": 0,
+  "servings": 3,
+  "source": "The Carnivore Bar on X",
+  "steps": [
+   "Heat the oven to 350°F and line a baking sheet with parchment.",
+   "Beat the eggs, then mix in the baking powder and milk powder to make a thick batter.",
+   "With wet hands or a scoop, shape bun-sized rounds on the parchment.",
+   "Bake 20 to 30 minutes, until golden. Cool a little before slicing."
+  ],
+  "title": "Carnivore brioche buns",
+  "url": "https://x.com/thecarnivorebar/status/2025242039366156653",
+  "id": "carnivore-brioche-buns"
+ },
+ {
+  "added": 1798553260000,
+  "cook": 55,
+  "course": "Main",
+  "image": "photos/chicken-tikka-masala.jpg",
+  "ingredients": [
+   {
+    "group": "Chicken",
+    "item": "plain yogurt",
+    "note": "",
+    "q": 0.25,
+    "unit": "cup"
+   },
+   {
+    "aisle": "Baking and spices",
+    "group": "Chicken",
+    "item": "garam masala",
+    "note": "",
+    "q": 2,
+    "unit": "tsp"
+   },
+   {
+    "group": "Chicken",
+    "item": "paprika",
+    "note": "",
+    "q": 2,
+    "unit": "tsp"
+   },
+   {
+    "group": "Chicken",
+    "item": "black pepper",
+    "note": "freshly ground",
+    "q": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "group": "Chicken",
+    "item": "salt",
+    "note": "",
+    "q": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "aisle": "Baking and spices",
+    "group": "Chicken",
+    "item": "cayenne pepper",
+    "note": "",
+    "q": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "aisle": "Baking and spices",
+    "group": "Chicken",
+    "item": "ground coriander",
+    "note": "",
+    "q": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "group": "Chicken",
+    "item": "boneless chicken breast",
+    "note": "skinless, in 1-inch strips",
+    "q": 1,
+    "unit": "lb"
+   },
+   {
+    "group": "Sauce",
+    "item": "vegetable oil",
+    "note": "",
+    "q": 3,
+    "unit": "tbsp"
+   },
+   {
+    "aisle": "Baking and spices",
+    "group": "Sauce",
+    "item": "cumin seeds",
+    "note": "",
+    "q": 1,
+    "unit": "tsp"
+   },
+   {
+    "group": "Sauce",
+    "item": "onion",
+    "note": "large, chopped",
+    "q": 1,
+    "unit": ""
+   },
+   {
+    "aisle": "Produce",
+    "group": "Sauce",
+    "item": "green chile peppers",
+    "note": "minced",
+    "q": 2,
+    "unit": ""
+   },
+   {
+    "group": "Sauce",
+    "item": "garlic",
+    "note": "minced",
+    "q": 3,
+    "unit": "clove"
+   },
+   {
+    "aisle": "Produce",
+    "group": "Sauce",
+    "item": "fresh ginger",
+    "note": "grated",
+    "q": 1,
+    "unit": "tbsp"
+   },
+   {
+    "aisle": "Produce",
+    "group": "Sauce",
+    "item": "Roma tomatoes",
+    "note": "medium, diced",
+    "q": 2,
+    "unit": ""
+   },
+   {
+    "group": "Sauce",
+    "item": "tomato paste",
+    "note": "",
+    "q": 0.5,
+    "unit": "cup"
+   },
+   {
+    "group": "Sauce",
+    "item": "water",
+    "note": "",
+    "q": 0.25,
+    "unit": "cup"
+   },
+   {
+    "aisle": "Baking and spices",
+    "group": "Sauce",
+    "item": "garam masala",
+    "note": "",
+    "q": 1,
+    "unit": "tsp"
+   },
+   {
+    "aisle": "Baking and spices",
+    "group": "Sauce",
+    "item": "ground coriander",
+    "note": "",
+    "q": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "aisle": "Baking and spices",
+    "group": "Sauce",
+    "item": "ground turmeric",
+    "note": "",
+    "q": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "group": "Sauce",
+    "item": "salt",
+    "note": "or to taste",
+    "q": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "group": "Sauce",
+    "item": "heavy cream",
+    "note": "",
+    "q": 0.5,
+    "unit": "cup"
+   },
+   {
+    "group": "Sauce",
+    "item": "fresh cilantro",
+    "note": "chopped",
+    "q": 0.5,
+    "unit": "bunch"
+   }
+  ],
+  "notes": "Allow 2 extra hours for the chicken to marinate; the time shown is prep and cooking only.",
+  "occasions": [
+   "Sunday dinner"
+  ],
+  "prep": 35,
+  "servings": 4,
+  "source": "Allrecipes",
+  "steps": [
+   "Mix the yogurt with the rest of the chicken seasonings in a large bowl. Coat the chicken, cover and refrigerate 2 hours.",
+   "Heat the oven to 450°F and grease a rimmed baking sheet.",
+   "Lift the chicken out of the marinade and space it out on the sheet. Bake about 10 minutes, until browned and at least 165°F inside. Set aside.",
+   "For the sauce, heat the oil in a large skillet over medium. Toast the cumin seeds about 3 minutes, then soften the onion 4 to 5 minutes.",
+   "Add the chiles, garlic and ginger and keep stirring 15 to 20 minutes, until the onion is browned.",
+   "Stir in the tomatoes, tomato paste and water and cook about 10 minutes, until the tomatoes break down.",
+   "Add the garam masala, coriander, turmeric and salt, then the chicken and cream. Cover and simmer 10 minutes.",
+   "Top with the cilantro. Good over rice or with naan."
+  ],
+  "title": "Chicken tikka masala",
+  "url": "https://www.allrecipes.com/recipe/228446/authentic-chicken-tikka-masala/",
+  "id": "chicken-tikka-masala"
+ },
+ {
+  "added": 1798553900000,
+  "cook": 15,
+  "course": "Breakfast",
+  "image": "photos/churro-hawaiian-roll-french-toast-bites.jpg",
+  "ingredients": [
+   {
+    "item": "large eggs",
+    "note": "",
+    "q": 3,
+    "unit": ""
+   },
+   {
+    "aisle": "Dairy and eggs",
+    "item": "half and half",
+    "note": "",
+    "q": 0.75,
+    "unit": "cup"
+   },
+   {
+    "item": "ground cinnamon",
+    "note": "for the batter",
+    "q": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "vanilla extract",
+    "note": "",
+    "q": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "salted butter",
+    "note": "divided",
+    "q": 3,
+    "unit": "tbsp"
+   },
+   {
+    "aisle": "Bakery",
+    "item": "King's Hawaiian sweet rolls",
+    "note": "12-pack",
+    "q": 1,
+    "unit": "package"
+   },
+   {
+    "item": "sugar",
+    "note": "for coating",
+    "q": 0.25,
+    "unit": "cup"
+   },
+   {
+    "item": "ground cinnamon",
+    "note": "for coating",
+    "q": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "aisle": "Baking and spices",
+    "item": "salted caramel or syrup",
+    "note": "for dipping",
+    "q": 0.3333,
+    "unit": "cup"
+   }
+  ],
+  "notes": "",
+  "occasions": [
+   "Christmas"
+  ],
+  "prep": 5,
+  "servings": 4,
+  "source": "Grilled Cheese Social",
+  "steps": [
+   "Whisk the eggs, half and half, ½ tsp cinnamon and the vanilla.",
+   "Pull the rolls apart and dip each one 15 to 20 seconds. Any longer and they get soggy.",
+   "Melt 2 tbsp of the butter in a large pan over medium. Cook half the rolls 2 to 3 minutes a side, until golden all over. Repeat with the rest of the butter and rolls.",
+   "Mix the sugar with the other ½ tsp cinnamon in a shallow dish and roll the hot bites in it.",
+   "Serve with salted caramel or syrup for dipping."
+  ],
+  "title": "Churro Hawaiian roll French toast bites",
+  "url": "https://grilledcheesesocial.com/2023/12/18/hawaiian-roll-french-toast",
+  "id": "churro-hawaiian-roll-french-toast-bites"
+ },
+ {
+  "added": 1798553200000,
+  "cook": 75,
+  "course": "Side",
+  "image": "photos/crispy-roast-potatoes.jpg",
+  "ingredients": [
+   {
+    "item": "kosher salt",
+    "note": "for the water, plus more to taste",
+    "q": 2,
+    "unit": "tbsp"
+   },
+   {
+    "item": "baking soda",
+    "note": "",
+    "q": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "russet or Yukon Gold potatoes",
+    "note": "peeled, cut in quarters, sixths or eighths",
+    "q": 4,
+    "unit": "lb"
+   },
+   {
+    "item": "olive oil",
+    "note": "extra-virgin; or duck, goose or beef fat",
+    "q": 5,
+    "unit": "tbsp"
+   },
+   {
+    "aisle": "Produce",
+    "item": "fresh rosemary",
+    "note": "small handful of leaves, finely chopped",
+    "q": null,
+    "unit": ""
+   },
+   {
+    "item": "garlic",
+    "note": "medium, minced",
+    "q": 3,
+    "unit": "clove"
+   },
+   {
+    "item": "black pepper",
+    "note": "freshly ground, to taste",
+    "q": null,
+    "unit": ""
+   },
+   {
+    "aisle": "Produce",
+    "item": "fresh parsley",
+    "note": "small handful of leaves, minced",
+    "q": null,
+    "unit": ""
+   }
+  ],
+  "notes": "Serves 6 to 8. Russets come out crispest with fluffy middles; Yukon Golds are creamier and a little less crisp. A mix works too. Keep the chunks big, at least 2 to 3 inches.",
+  "occasions": [
+   "Christmas",
+   "Thanksgiving",
+   "Sunday dinner"
+  ],
+  "prep": 10,
+  "servings": 8,
+  "source": "J. Kenji López-Alt, Serious Eats",
+  "steps": [
+   "Heat the oven to 450°F, or 400°F convection, with a rack in the center.",
+   "Boil 2 quarts of water. Stir in 2 tbsp kosher salt, the baking soda and the potatoes. Once it boils again, simmer about 10 minutes, until a knife slides in easily.",
+   "Meanwhile, cook the oil, rosemary, garlic and a few grinds of pepper in a small saucepan over medium, stirring constantly, about 3 minutes, until the garlic just turns golden. Strain right away into a large bowl and save the garlic and rosemary.",
+   "Drain the potatoes and let them steam dry in the pot for 30 seconds. Add to the oil with a little salt and pepper and shake hard until a thick, mashed-looking paste coats them.",
+   "Spread out on a large rimmed baking sheet and roast 20 minutes without touching them.",
+   "Loosen with a thin metal spatula and turn. Roast 30 to 40 minutes more, turning a few times, until deep brown and crisp.",
+   "Toss with the saved garlic and rosemary and the parsley. Season and serve right away."
+  ],
+  "title": "Crispy roast potatoes",
+  "url": "https://www.seriouseats.com/the-best-roast-potatoes-ever-recipe",
+  "id": "crispy-roast-potatoes"
+ },
+ {
+  "added": 1798552800000,
+  "cook": 15,
+  "course": "Main",
+  "image": "photos/easy-chicken-saltimbocca.jpg",
+  "ingredients": [
+   {
+    "item": "chicken cutlets",
+    "note": "about 4 oz each",
+    "q": 4,
+    "unit": ""
+   },
+   {
+    "item": "salt and black pepper",
+    "note": "to taste",
+    "q": null,
+    "unit": ""
+   },
+   {
+    "aisle": "Produce",
+    "item": "fresh sage",
+    "note": "minced",
+    "q": 2,
+    "unit": "tsp"
+   },
+   {
+    "aisle": "Produce",
+    "item": "sage leaves",
+    "note": "fresh",
+    "q": 4,
+    "unit": ""
+   },
+   {
+    "item": "prosciutto",
+    "note": "8 to cover both sides",
+    "q": 4,
+    "unit": "slice"
+   },
+   {
+    "item": "olive oil",
+    "note": "",
+    "q": 2,
+    "unit": "tbsp"
+   },
+   {
+    "item": "shallot",
+    "note": "minced",
+    "q": 1,
+    "unit": ""
+   },
+   {
+    "item": "flour",
+    "note": "",
+    "q": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "chicken broth",
+    "note": "",
+    "q": 0.5,
+    "unit": "cup"
+   },
+   {
+    "item": "dry white wine",
+    "note": "or vermouth",
+    "q": 0.3333,
+    "unit": "cup"
+   },
+   {
+    "item": "butter",
+    "note": "",
+    "q": 2,
+    "unit": "tbsp"
+   },
+   {
+    "item": "fresh parsley",
+    "note": "finely chopped",
+    "q": 2,
+    "unit": "tsp"
+   },
+   {
+    "aisle": "Produce",
+    "item": "lemon juice",
+    "note": "",
+    "q": 1,
+    "unit": "tbsp"
+   }
+  ],
+  "notes": "",
+  "occasions": [
+   "Weeknight dinner"
+  ],
+  "prep": 10,
+  "servings": 4,
+  "source": "Food with Feeling",
+  "steps": [
+   "Salt and pepper the cutlets on both sides.",
+   "Scatter minced sage over one side of each, press on a slice of prosciutto, top with a sage leaf and pin with a toothpick.",
+   "Heat the oil in a large skillet over medium. Sear prosciutto side down about 3 minutes, flip, and cook 3 to 5 minutes more. Move to a plate and cover with foil.",
+   "Pour off all but about 1 tsp of oil. Soften the shallot for 2 minutes, then stir in the flour for 1 minute.",
+   "Add the wine and broth, scrape up the browned bits and simmer about 4 minutes, until slightly thick.",
+   "Lower the heat and whisk in the butter, parsley and lemon juice.",
+   "Return the chicken and its juices, prosciutto side up, for about 1 minute. It should reach 165°F after resting. Pull the toothpicks and spoon the sauce over."
+  ],
+  "title": "Easy chicken saltimbocca",
+  "url": "https://foodwithfeeling.com/easy-chicken-saltimbocca/",
+  "id": "easy-chicken-saltimbocca"
+ },
+ {
+  "added": 1798552800000,
+  "cook": 15,
+  "course": "Main",
+  "image": "photos/grilled-vegetable-quesadillas.jpg",
+  "ingredients": [
+   {
+    "item": "zucchini",
+    "note": "small, sliced ¼ inch on the diagonal",
+    "q": 1,
+    "unit": ""
+   },
+   {
+    "item": "yellow squash",
+    "note": "small, sliced ¼ inch on the diagonal",
+    "q": 1,
+    "unit": ""
+   },
+   {
+    "item": "red bell pepper",
+    "note": "seeded",
+    "q": 1,
+    "unit": ""
+   },
+   {
+    "item": "red onion",
+    "note": "small, in ¼-inch rounds",
+    "q": 1,
+    "unit": ""
+   },
+   {
+    "item": "portobello mushroom",
+    "note": "large, sliced ½ inch",
+    "q": 1,
+    "unit": ""
+   },
+   {
+    "item": "olive oil",
+    "note": "",
+    "q": 2,
+    "unit": "tbsp"
+   },
+   {
+    "aisle": "Baking and spices",
+    "item": "salt and white pepper",
+    "note": "to taste",
+    "q": null,
+    "unit": ""
+   },
+   {
+    "item": "whole grain tortillas",
+    "note": "",
+    "q": 4,
+    "unit": ""
+   },
+   {
+    "aisle": "Pantry",
+    "item": "pesto",
+    "note": "",
+    "q": 4,
+    "unit": "tbsp"
+   },
+   {
+    "item": "mozzarella cheese",
+    "note": "part-skim, shredded",
+    "q": 2,
+    "unit": "cup"
+   },
+   {
+    "item": "goat cheese",
+    "note": "",
+    "q": 4,
+    "unit": "oz"
+   }
+  ],
+  "notes": "The original says it makes 2 quesadillas, but these amounts fill 4 folded tortillas, one per person.",
+  "occasions": [
+   "Cookout"
+  ],
+  "prep": 15,
+  "servings": 4,
+  "source": "Domesticate Me",
+  "steps": [
+   "Toss the vegetables with the oil, salt and white pepper.",
+   "Grill about 3 minutes a side, until just tender. Cool 5 minutes and cut into 1-inch pieces.",
+   "Spread each tortilla with 1 tbsp pesto. On one half, layer ¼ cup mozzarella, a quarter of the vegetables, 1 oz goat cheese and another ¼ cup mozzarella. Fold closed.",
+   "Grill on a lightly oiled grate 3 minutes a side, until the cheese melts.",
+   "Slice and serve."
+  ],
+  "title": "Grilled vegetable quesadillas with goat cheese and pesto",
+  "url": "https://domesticate-me.com/grilled-vegetable-quesadilla/",
+  "id": "grilled-vegetable-quesadillas"
+ },
+ {
+  "added": 1798565894725,
+  "cook": 40,
+  "course": "Main",
+  "ingredients": [
+   {
+    "item": "beef tenderloin",
+    "note": "trimmed, cut in two pieces and tied",
+    "q": 4,
+    "q2": 5,
+    "unit": "lb"
+   },
+   {
+    "item": "salt",
+    "note": "",
+    "q": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "black pepper",
+    "note": "",
+    "q": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "olive oil",
+    "note": "",
+    "q": 2,
+    "unit": "tbsp"
+   },
+   {
+    "item": "salted butter",
+    "note": "softened",
+    "q": 4,
+    "unit": "tbsp"
+   },
+   {
+    "item": "garlic",
+    "note": "minced",
+    "q": 2,
+    "unit": "tsp"
+   },
+   {
+    "item": "prepared horseradish (or dijon mustard)",
+    "note": "",
+    "q": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "rosemary",
+    "note": "minced (or thyme)",
+    "q": 1,
+    "unit": "tsp"
+   }
+  ],
+  "notes": "Amounts come from copies of the recipe on Samsung Food, Recipe Cart and Copy Me That, which credit iwashyoudry.com. The search result for the page itself did not show the ingredient list. Servings, prep (15 min) and cook (40 min) are from those copies. The 3 to 5 minutes per side searing time, 425 F and 20 to 25 minutes roasting time appear in the page snippet. The Samsung Food copy lists 4 lb and the others list 4 to 5 lb. Pinterest listings show 4 lb.",
+  "occasions": [
+   "Christmas",
+   "Holiday dinner"
+  ],
+  "prep": 15,
+  "servings": 10,
+  "source": "I Wash You Dry (Shawn)",
+  "steps": [
+   "Trim the tenderloin if needed, cut it in half into two pieces, tuck the thin end under, and tie each piece with butcher's twine.",
+   "Optional: season all over with salt and pepper and refrigerate uncovered overnight (at least 10 hours) for a better crust. If you skip this, season after tying.",
+   "Let the meat sit on the counter for about 2 hours before cooking so it comes to room temperature.",
+   "Preheat the oven to 425 F.",
+   "Heat the oil in a large cast-iron skillet over medium-high heat. Sear the tenderloin on all sides, 3 to 5 minutes per side, until golden brown.",
+   "Roast at 425 F until it reaches the internal temperature you want, about 20 to 25 minutes.",
+   "Move the roast to a cutting board and let it rest so the juices redistribute before slicing."
+  ],
+  "title": "Million Dollar Roast Beef Tenderloin",
+  "url": "https://iwashyoudry.com/roast-beef-tenderloin-recipe/",
+  "id": "million-dollar-roast-beef-tenderloin-rj3u"
+ },
+ {
+  "added": 1798552800000,
+  "cook": 30,
+  "course": "Soup",
+  "image": "photos/mulligatawny-red-lentil-chicken-soup.jpg",
+  "ingredients": [
+   {
+    "item": "vegetable oil",
+    "note": "",
+    "q": 2,
+    "unit": "tbsp"
+   },
+   {
+    "aisle": "Baking and spices",
+    "item": "garam masala",
+    "note": "or curry powder",
+    "q": 1,
+    "unit": "tbsp"
+   },
+   {
+    "item": "carrots",
+    "note": "2 to 3, diced",
+    "q": 1,
+    "unit": "cup"
+   },
+   {
+    "item": "yellow onion",
+    "note": "about 1 medium, chopped",
+    "q": 1,
+    "unit": "cup"
+   },
+   {
+    "item": "celery",
+    "note": "about 2 stalks, finely chopped",
+    "q": 0.5,
+    "unit": "cup"
+   },
+   {
+    "item": "apple",
+    "note": "Honeycrisp or Fuji, peeled, finely chopped",
+    "q": 1,
+    "unit": ""
+   },
+   {
+    "item": "chicken broth",
+    "note": "",
+    "q": 6,
+    "unit": "cup"
+   },
+   {
+    "aisle": "Pantry",
+    "item": "coconut milk",
+    "note": "canned, unsweetened",
+    "q": 1,
+    "unit": "cup"
+   },
+   {
+    "item": "red lentils",
+    "note": "",
+    "q": 1.3333,
+    "unit": "cup"
+   },
+   {
+    "item": "salt",
+    "note": "scant",
+    "q": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "cooked chicken",
+    "note": "shredded; rotisserie works",
+    "q": 2,
+    "unit": "cup"
+   },
+   {
+    "aisle": "Produce",
+    "item": "lime juice",
+    "note": "fresh, plus wedges to serve",
+    "q": 1,
+    "unit": "tbsp"
+   },
+   {
+    "aisle": "Baking and spices",
+    "item": "cayenne pepper",
+    "note": "optional",
+    "q": 1,
+    "unit": "pinch"
+   },
+   {
+    "item": "fresh cilantro",
+    "note": "chopped",
+    "q": 0.5,
+    "unit": "cup"
+   }
+  ],
+  "notes": "Serves 4 to 6.",
+  "occasions": [
+   "Weeknight dinner"
+  ],
+  "prep": 15,
+  "servings": 6,
+  "source": "Once Upon a Chef",
+  "steps": [
+   "Heat the oil in a large pot over medium and stir in the garam masala for about 30 seconds, until fragrant.",
+   "Add the carrots, onion, celery and apple and soften 7 to 8 minutes, stirring often.",
+   "Add the broth, coconut milk, lentils and salt. Bring to a boil, then simmer uncovered on low about 15 minutes, until the lentils break down.",
+   "Purée with an immersion blender until slightly thick. In a regular blender, do 2 to 3 cups with the lid vented under a towel, then stir it back in.",
+   "Stir in the chicken and lime juice and heat through.",
+   "Adjust the salt, lime and cayenne. Serve with cilantro and lime wedges."
+  ],
+  "title": "Red lentil and chicken soup (mulligatawny)",
+  "url": "https://www.onceuponachef.com/2015/10/indian-red-lentil-soup.html",
+  "id": "mulligatawny-red-lentil-chicken-soup"
+ },
+ {
+  "added": 1798553380000,
+  "cook": 15,
+  "course": "Sauce",
+  "image": "photos/mushroom-cream-gravy.jpg",
+  "ingredients": [
+   {
+    "item": "butter",
+    "note": "",
+    "q": 3,
+    "unit": "tbsp"
+   },
+   {
+    "item": "shallots",
+    "note": "minced",
+    "q": 2,
+    "unit": ""
+   },
+   {
+    "item": "garlic",
+    "note": "minced",
+    "q": 2,
+    "unit": "clove"
+   },
+   {
+    "item": "button mushrooms",
+    "note": "sliced; one small package",
+    "q": 4,
+    "unit": "oz"
+   },
+   {
+    "aisle": "Produce",
+    "item": "fresh rosemary",
+    "note": "minced",
+    "q": 1,
+    "unit": "tbsp"
+   },
+   {
+    "item": "dry white wine",
+    "note": "divided",
+    "q": 6,
+    "unit": "tbsp"
+   },
+   {
+    "item": "heavy cream",
+    "note": "",
+    "q": 1,
+    "unit": "cup"
+   },
+   {
+    "item": "salt and black pepper",
+    "note": "to taste; the original uses sea salt",
+    "q": null,
+    "unit": ""
+   },
+   {
+    "item": "Parmesan cheese",
+    "note": "grated, or to taste",
+    "q": 1,
+    "unit": "tsp"
+   }
+  ],
+  "notes": "Good over mashed potatoes or long, flat noodles. You can swap the rosemary for a mix of paprika and cayenne. There's no flour in it.",
+  "occasions": [
+   "Thanksgiving",
+   "Sunday dinner"
+  ],
+  "prep": 15,
+  "servings": 6,
+  "source": "Amber D Marcu, Allrecipes",
+  "steps": [
+   "Melt the butter in a heavy pan over medium until foamy, 3 to 4 minutes.",
+   "Cook the shallots and garlic 3 minutes, stirring. Add the mushrooms and rosemary, coat them in the butter and cook 1 minute.",
+   "Add 4 tbsp of the wine and cook 3 to 5 minutes, stirring, until the mushrooms are golden brown.",
+   "Turn up to medium-high. Add the cream and the last 2 tbsp of wine and stir about 5 minutes, until thick and creamy.",
+   "Season with salt and pepper and sprinkle with the Parmesan."
+  ],
+  "title": "Mushroom cream gravy",
+  "url": "https://www.allrecipes.com/recipe/232273/mushroom-cream-gravy-sauce/",
+  "id": "mushroom-cream-gravy"
+ },
+ {
+  "added": 1798552800000,
+  "cook": 50,
+  "course": "Side",
+  "image": "photos/neelys-bbq-baked-beans.jpg",
+  "ingredients": [
+   {
+    "item": "olive oil",
+    "note": "",
+    "q": 1,
+    "unit": "tbsp"
+   },
+   {
+    "item": "red bell pepper",
+    "note": "chopped",
+    "q": 1,
+    "unit": ""
+   },
+   {
+    "item": "onion",
+    "note": "chopped",
+    "q": 0.5,
+    "unit": ""
+   },
+   {
+    "item": "garlic",
+    "note": "chopped",
+    "q": 2,
+    "unit": "clove"
+   },
+   {
+    "item": "baked beans",
+    "note": "28 oz each",
+    "q": 2,
+    "unit": "can"
+   },
+   {
+    "item": "brown sugar",
+    "note": "",
+    "q": 0.5,
+    "unit": "cup"
+   },
+   {
+    "buy": false,
+    "item": "BBQ seasoning",
+    "note": "from the batch below",
+    "q": 0.3333,
+    "unit": "cup"
+   },
+   {
+    "item": "molasses",
+    "note": "",
+    "q": 0.25,
+    "unit": "cup"
+   },
+   {
+    "buy": false,
+    "item": "BBQ sauce",
+    "note": "from the batch below",
+    "q": 1,
+    "unit": "cup"
+   },
+   {
+    "item": "pork or beef brisket",
+    "note": "cooked, chopped",
+    "q": 0.75,
+    "unit": "cup"
+   },
+   {
+    "group": "BBQ seasoning",
+    "item": "paprika",
+    "note": "",
+    "q": 1.5,
+    "unit": "cup"
+   },
+   {
+    "group": "BBQ seasoning",
+    "item": "sugar",
+    "note": "",
+    "q": 0.75,
+    "unit": "cup"
+   },
+   {
+    "aisle": "Baking and spices",
+    "group": "BBQ seasoning",
+    "item": "onion powder",
+    "note": "",
+    "q": 3.75,
+    "unit": "tbsp"
+   },
+   {
+    "group": "BBQ sauce",
+    "item": "ketchup",
+    "note": "",
+    "q": 2,
+    "unit": "cup"
+   },
+   {
+    "group": "BBQ sauce",
+    "item": "water",
+    "note": "",
+    "q": 1,
+    "unit": "cup"
+   },
+   {
+    "group": "BBQ sauce",
+    "item": "apple cider vinegar",
+    "note": "",
+    "q": 0.5,
+    "unit": "cup"
+   },
+   {
+    "group": "BBQ sauce",
+    "item": "brown sugar",
+    "note": "light",
+    "q": 5,
+    "unit": "tbsp"
+   },
+   {
+    "group": "BBQ sauce",
+    "item": "sugar",
+    "note": "",
+    "q": 5,
+    "unit": "tbsp"
+   },
+   {
+    "group": "BBQ sauce",
+    "item": "black pepper",
+    "note": "freshly ground",
+    "q": 0.5,
+    "unit": "tbsp"
+   },
+   {
+    "aisle": "Baking and spices",
+    "group": "BBQ sauce",
+    "item": "onion powder",
+    "note": "",
+    "q": 0.5,
+    "unit": "tbsp"
+   },
+   {
+    "group": "BBQ sauce",
+    "item": "ground mustard",
+    "note": "",
+    "q": 0.5,
+    "unit": "tbsp"
+   },
+   {
+    "aisle": "Produce",
+    "group": "BBQ sauce",
+    "item": "lemon juice",
+    "note": "",
+    "q": 1,
+    "unit": "tbsp"
+   },
+   {
+    "group": "BBQ sauce",
+    "item": "Worcestershire sauce",
+    "note": "",
+    "q": 1,
+    "unit": "tbsp"
+   }
+  ],
+  "notes": "The time shown doesn't include making the sauce. Both batches make extra: about 3½ cups of sauce and over 2 cups of seasoning. Store-bought works if you're short on time.",
+  "occasions": [
+   "Cookout"
+  ],
+  "prep": 5,
+  "servings": 8,
+  "source": "Patrick and Gina Neely, Food Network",
+  "steps": [
+   "Make the sauce first: boil everything on its list, then simmer uncovered 1 hour 15 minutes, stirring often.",
+   "Stir the seasoning ingredients together. Leftovers keep 6 months in an airtight container.",
+   "Heat the oven to 275°F.",
+   "Warm the oil in a large Dutch oven over medium and soften the pepper, onion and garlic, about 2 minutes.",
+   "Add the beans, brown sugar, ⅓ cup seasoning, molasses, 1 cup sauce and the meat. Bring to a low simmer.",
+   "Cover and bake 45 minutes."
+  ],
+  "title": "Barbecue baked beans",
+  "url": "https://www.foodnetwork.com/recipes/patrick-and-gina-neely/barbeque-baked-beans-recipe.html",
+  "id": "neelys-bbq-baked-beans"
+ },
+ {
+  "added": 1798553100000,
+  "cook": 25,
+  "course": "Main",
+  "image": "photos/penne-alla-vodka.jpg",
+  "ingredients": [
+   {
+    "item": "unsalted butter",
+    "note": "",
+    "q": 3,
+    "unit": "tbsp"
+   },
+   {
+    "item": "shallot",
+    "note": "finely chopped",
+    "q": 1,
+    "unit": ""
+   },
+   {
+    "item": "garlic",
+    "note": "finely chopped",
+    "q": 2,
+    "unit": "clove"
+   },
+   {
+    "item": "tomato paste",
+    "note": "",
+    "q": 0.5,
+    "unit": "cup"
+   },
+   {
+    "aisle": "Baking and spices",
+    "item": "red pepper flakes",
+    "note": "",
+    "q": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "vodka",
+    "note": "",
+    "q": 2,
+    "unit": "tbsp"
+   },
+   {
+    "item": "kosher salt",
+    "note": "for the pasta water and to taste",
+    "q": null,
+    "unit": ""
+   },
+   {
+    "aisle": "Pantry",
+    "item": "penne pasta",
+    "note": "or rigatoni",
+    "q": 1,
+    "unit": "lb"
+   },
+   {
+    "item": "heavy cream",
+    "note": "",
+    "q": 0.5,
+    "unit": "cup"
+   },
+   {
+    "item": "Parmesan cheese",
+    "note": "finely grated, divided, plus more to serve",
+    "q": 0.5,
+    "unit": "cup"
+   },
+   {
+    "aisle": "Produce",
+    "item": "fresh basil",
+    "note": "to serve",
+    "q": null,
+    "unit": ""
+   }
+  ],
+  "notes": "",
+  "occasions": [
+   "Weeknight dinner"
+  ],
+  "prep": 10,
+  "servings": 4,
+  "source": "Lena Abraham, Delish",
+  "steps": [
+   "Melt the butter in a large skillet over medium. Soften the shallot and garlic 4 to 5 minutes, stirring often.",
+   "Stir in the tomato paste and pepper flakes and cook about 5 minutes, until the paste starts to darken.",
+   "Pour in the vodka, scrape up the browned bits and take the pan off the heat.",
+   "Meanwhile, boil the pasta in salted water until al dente, following the package. Save 2 cups of the water, then drain.",
+   "Put the sauce back over medium. Stir in the cream and ¼ cup pasta water, then half the Parmesan until it melts.",
+   "Off the heat, stir in the pasta and the rest of the Parmesan. If it looks dry, add pasta water about 1 tbsp at a time. Salt to taste.",
+   "Serve topped with more Parmesan and the basil."
+  ],
+  "title": "Penne alla vodka",
+  "url": "https://www.delish.com/cooking/recipe-ideas/a26556220/penne-alla-vodka-recipe/",
+  "id": "penne-alla-vodka"
+ },
+ {
+  "added": 1798552800000,
+  "cook": 40,
+  "course": "Soup",
+  "image": "photos/potato-leek-tahini-soup.jpg",
+  "ingredients": [
+   {
+    "item": "unsalted butter",
+    "note": "",
+    "q": 3,
+    "unit": "tbsp"
+   },
+   {
+    "item": "leeks",
+    "note": "large, dark green parts removed, diced",
+    "q": 3,
+    "unit": ""
+   },
+   {
+    "item": "celery",
+    "note": "diced",
+    "q": 2,
+    "unit": "stalk"
+   },
+   {
+    "item": "dried thyme",
+    "note": "",
+    "q": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "garlic",
+    "note": "minced",
+    "q": 3,
+    "unit": "clove"
+   },
+   {
+    "item": "Yukon Gold potatoes",
+    "note": "peeled, diced",
+    "q": 2,
+    "unit": "lb"
+   },
+   {
+    "item": "vegetable broth",
+    "note": "",
+    "q": 6,
+    "unit": "cup"
+   },
+   {
+    "item": "garbanzo beans",
+    "note": "about 14 oz, drained",
+    "q": 1,
+    "unit": "can"
+   },
+   {
+    "aisle": "Pantry",
+    "item": "tahini",
+    "note": "",
+    "q": 0.5,
+    "unit": "cup"
+   },
+   {
+    "item": "salt and black pepper",
+    "note": "to taste",
+    "q": null,
+    "unit": ""
+   },
+   {
+    "item": "heavy cream",
+    "note": "",
+    "q": 1,
+    "unit": "cup"
+   },
+   {
+    "group": "Toppings",
+    "item": "goat cheese",
+    "note": "crumbled, optional",
+    "q": null,
+    "unit": ""
+   },
+   {
+    "aisle": "Baking and spices",
+    "group": "Toppings",
+    "item": "crushed red pepper",
+    "note": "optional",
+    "q": null,
+    "unit": ""
+   },
+   {
+    "aisle": "Pantry",
+    "group": "Toppings",
+    "item": "crispy chickpeas",
+    "note": "optional",
+    "q": null,
+    "unit": ""
+   }
+  ],
+  "notes": "",
+  "occasions": [
+   "Weeknight dinner"
+  ],
+  "prep": 5,
+  "servings": 8,
+  "source": "Cooking and Beer",
+  "steps": [
+   "Melt the butter in a large Dutch oven over medium. Cook the leeks, celery and thyme with salt and pepper about 5 minutes, until tender.",
+   "Add the garlic and potatoes for 2 minutes, then the broth. Bring to a boil and simmer 20 minutes.",
+   "Stir in the garbanzos and tahini and simmer 5 minutes more.",
+   "Blend until smooth. Season, stir in the cream and warm through for 5 minutes.",
+   "Serve with any of the toppings."
+  ],
+  "title": "Potato leek tahini soup",
+  "url": "https://www.cookingandbeer.com/2016/11/potato-leek-tahini-soup/",
+  "id": "potato-leek-tahini-soup"
+ },
+ {
+  "added": 1798553900000,
+  "cook": 55,
+  "course": "Dessert",
+  "image": "photos/pumpkin-pudding-pie.jpg",
+  "ingredients": [
+   {
+    "aisle": "Baking and spices",
+    "item": "pie crusts",
+    "note": "pastry or graham cracker, homemade or store-bought",
+    "q": 3,
+    "unit": ""
+   },
+   {
+    "item": "sugar",
+    "note": "",
+    "q": 2.5,
+    "unit": "cup"
+   },
+   {
+    "item": "pumpkin purée",
+    "note": "15 oz",
+    "q": 1,
+    "unit": "can"
+   },
+   {
+    "item": "eggs",
+    "note": "",
+    "q": 2,
+    "unit": ""
+   },
+   {
+    "item": "baking soda",
+    "note": "",
+    "q": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "flour",
+    "note": "",
+    "q": 2,
+    "unit": "cup"
+   },
+   {
+    "item": "baking powder",
+    "note": "",
+    "q": 2,
+    "unit": "tsp"
+   },
+   {
+    "item": "ground cinnamon",
+    "note": "",
+    "q": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "vanilla extract",
+    "note": "",
+    "q": 0.25,
+    "unit": "tsp"
+   },
+   {
+    "item": "salt",
+    "note": "",
+    "q": 1,
+    "unit": "pinch"
+   },
+   {
+    "item": "milk",
+    "note": "",
+    "q": 2.5,
+    "unit": "cup"
+   },
+   {
+    "item": "butter",
+    "note": "melted",
+    "q": 4,
+    "unit": "tbsp"
+   },
+   {
+    "aisle": "Produce",
+    "item": "orange",
+    "note": "for zest",
+    "q": 1,
+    "unit": ""
+   },
+   {
+    "aisle": "Baking and spices",
+    "item": "powdered sugar",
+    "note": "to dust the pies",
+    "q": 1,
+    "unit": "tsp"
+   },
+   {
+    "group": "Cardamom whipped cream",
+    "item": "heavy cream",
+    "note": "",
+    "q": 1,
+    "unit": "cup"
+   },
+   {
+    "aisle": "Baking and spices",
+    "group": "Cardamom whipped cream",
+    "item": "powdered sugar",
+    "note": "",
+    "q": 2,
+    "unit": "tbsp"
+   },
+   {
+    "aisle": "Baking and spices",
+    "group": "Cardamom whipped cream",
+    "item": "ground cardamom",
+    "note": "",
+    "q": 1,
+    "unit": "tsp"
+   },
+   {
+    "group": "Cardamom whipped cream",
+    "item": "ground nutmeg",
+    "note": "",
+    "q": 1,
+    "unit": "pinch"
+   }
+  ],
+  "notes": "Makes about 3 pies, counted here as 8 slices each.",
+  "occasions": [
+   "Thanksgiving",
+   "Christmas"
+  ],
+  "prep": 0,
+  "servings": 24,
+  "source": "Demi Adejuyigbe on X",
+  "steps": [
+   "Heat the oven to 325°F and get the pie crusts ready.",
+   "Blend the sugar, pumpkin, eggs and baking soda in a large bowl, with the paddle if you're using a mixer.",
+   "Mix in the flour, baking powder, cinnamon, vanilla and salt.",
+   "Whisk in the milk and melted butter until smooth. The batter will be thin, but it sets in the oven.",
+   "Fill the crusts right to the edge and bake 55 minutes. Let the pies cool.",
+   "Dust with sifted powdered sugar and grate orange zest over the top.",
+   "For the whipped cream, chill a metal bowl and whisk in the freezer at least 15 minutes. Whisk the powdered sugar, cardamom and nutmeg together, add the cream and whip to stiff peaks.",
+   "Serve the cream on the cooled pie."
+  ],
+  "title": "Pumpkin pudding pie with orange zest and cardamom whipped cream",
+  "url": "https://x.com/electrolemon/status/1861519340874408197",
+  "id": "pumpkin-pudding-pie"
+ },
+ {
+  "added": 1798552800000,
+  "cook": 0,
+  "course": "Main",
+  "image": "photos/pumpkin-risotto.jpg",
+  "ingredients": [
+   {
+    "item": "chicken or vegetable stock",
+    "note": "low-sodium",
+    "q": 5.5,
+    "q2": 6,
+    "unit": "cup"
+   },
+   {
+    "aisle": "Pantry",
+    "item": "pumpkin purée",
+    "note": "not pie filling",
+    "q": 1,
+    "unit": "cup"
+   },
+   {
+    "item": "kosher salt",
+    "note": "",
+    "q": 2,
+    "unit": "tsp"
+   },
+   {
+    "item": "black pepper",
+    "note": "freshly ground",
+    "q": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "ground nutmeg",
+    "note": "",
+    "q": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "unsalted butter",
+    "note": "",
+    "q": 8,
+    "unit": "tbsp"
+   },
+   {
+    "item": "shallots",
+    "note": "7 to 8, minced",
+    "q": 8,
+    "unit": "oz"
+   },
+   {
+    "item": "arborio rice",
+    "note": "or carnaroli or vialone nano",
+    "q": 1.75,
+    "unit": "cup"
+   },
+   {
+    "item": "dry white wine",
+    "note": "or dry white vermouth",
+    "q": 1.5,
+    "unit": "cup"
+   },
+   {
+    "item": "Parmesan cheese",
+    "note": "grated",
+    "q": 1.25,
+    "unit": "cup"
+   },
+   {
+    "aisle": "Produce",
+    "item": "sage leaves",
+    "note": "large, finely chopped; optional",
+    "q": 6,
+    "q2": 10,
+    "unit": ""
+   }
+  ],
+  "notes": "",
+  "occasions": [
+   "Thanksgiving"
+  ],
+  "prep": 0,
+  "servings": 4,
+  "source": "The Kitchn",
+  "steps": [
+   "Bring the stock, pumpkin, salt, pepper and nutmeg to a gentle boil in a medium saucepan, then hold it at a simmer.",
+   "Melt the butter in a large saucepan over medium heat. Cook the shallots 6 to 7 minutes, until translucent and just browning at the edges.",
+   "Stir in the rice for 2 to 3 minutes to coat it. Turn the heat to low, pour in the wine and stir until it's absorbed.",
+   "Add the hot stock ½ cup at a time, stirring, and wait for each addition to soak in before the next.",
+   "Start tasting after 4½ to 5 cups, around 30 to 35 minutes. If it's still firm, keep going ¼ cup at a time; it can take about 45 minutes.",
+   "Stir in the Parmesan and sage and serve right away. Risotto doesn't hold."
+  ],
+  "title": "Pumpkin risotto",
+  "url": "https://www.thekitchn.com/recipe-pumpkin-risotto-237477",
+  "id": "pumpkin-risotto"
+ },
+ {
+  "added": 1798552800000,
+  "cook": 0,
+  "course": "Salad",
+  "image": "photos/ratatouille-panzanella.jpg",
+  "ingredients": [
+   {
+    "item": "Japanese eggplant",
+    "note": "halved lengthwise",
+    "q": 1,
+    "unit": ""
+   },
+   {
+    "item": "red onion",
+    "note": "medium, unpeeled, thickly sliced",
+    "q": 1,
+    "unit": ""
+   },
+   {
+    "item": "red bell pepper",
+    "note": "",
+    "q": 1,
+    "unit": ""
+   },
+   {
+    "item": "yellow squash",
+    "note": "halved lengthwise",
+    "q": 1,
+    "unit": ""
+   },
+   {
+    "item": "zucchini",
+    "note": "halved lengthwise",
+    "q": 1,
+    "unit": ""
+   },
+   {
+    "item": "canola oil",
+    "note": "for brushing",
+    "q": null,
+    "unit": ""
+   },
+   {
+    "aisle": "Bakery",
+    "item": "ciabatta loaf",
+    "note": "split horizontally",
+    "q": 0.5,
+    "unit": ""
+   },
+   {
+    "item": "cherry tomatoes",
+    "note": "cored",
+    "q": 12,
+    "unit": ""
+   },
+   {
+    "item": "baby arugula or spinach",
+    "note": "",
+    "q": 2,
+    "unit": "oz"
+   },
+   {
+    "item": "Parmesan cheese",
+    "note": "coarsely shredded",
+    "q": 0.25,
+    "unit": "cup"
+   },
+   {
+    "group": "Dressing",
+    "item": "fresh basil",
+    "note": "coarsely chopped",
+    "q": 1,
+    "unit": "cup"
+   },
+   {
+    "group": "Dressing",
+    "item": "fresh parsley",
+    "note": "flat-leaf, coarsely chopped",
+    "q": 1,
+    "unit": "cup"
+   },
+   {
+    "aisle": "Pantry",
+    "group": "Dressing",
+    "item": "red wine vinegar",
+    "note": "",
+    "q": 0.25,
+    "unit": "cup"
+   },
+   {
+    "group": "Dressing",
+    "item": "garlic",
+    "note": "finely chopped",
+    "q": 2,
+    "unit": "clove"
+   },
+   {
+    "group": "Dressing",
+    "item": "olive oil",
+    "note": "",
+    "q": 0.5,
+    "unit": "cup"
+   },
+   {
+    "group": "Dressing",
+    "item": "salt and black pepper",
+    "note": "to taste",
+    "q": null,
+    "unit": ""
+   }
+  ],
+  "notes": "Serves 4 to 6.",
+  "occasions": [
+   "Cookout"
+  ],
+  "prep": 45,
+  "servings": 6,
+  "source": "Bobby Flay, Food Network",
+  "steps": [
+   "Heat the grill to high.",
+   "Mix the herbs, vinegar, garlic, salt and pepper, then whisk in the olive oil.",
+   "Brush the vegetables and the cut side of the bread with canola oil and season them.",
+   "Grill the eggplant, squash, zucchini and onion covered, cut side down, about 4 minutes. Flip and give them 2 to 3 minutes more.",
+   "Leave the pepper on about 10 minutes longer, turning, until charred. Cover it in a bowl to steam for 10 minutes.",
+   "Grill the tomatoes in a basket, covered, about 5 minutes. Toast the bread about 3 minutes cut side down, then 1 minute on the other side.",
+   "Peel the onion and seed the pepper, then chop both. Cut the other vegetables and the bread into 2-inch cubes.",
+   "Toss with some of the dressing. Top with the greens, the rest of the dressing and the Parmesan, and serve right away."
+  ],
+  "title": "Ratatouille panzanella with herb-Parmesan dressing",
+  "url": "https://www.foodnetwork.com/recipes/bobby-flay/ratatouille-panzanella-salad-with-herb-parmesan-dressing-2474534",
+  "id": "ratatouille-panzanella"
+ },
+ {
+  "added": 1798552800000,
+  "cook": 210,
+  "course": "Main",
+  "image": "photos/short-ribs-three-cheese-polenta.jpg",
+  "ingredients": [
+   {
+    "item": "olive oil",
+    "note": "",
+    "q": 0.25,
+    "unit": "cup"
+   },
+   {
+    "item": "boneless beef short ribs",
+    "note": "8 oz each",
+    "q": 4,
+    "unit": ""
+   },
+   {
+    "item": "salt",
+    "note": "",
+    "q": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "black pepper",
+    "note": "",
+    "q": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "aisle": "Baking and spices",
+    "item": "garlic salt",
+    "note": "",
+    "q": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "seasoned salt",
+    "note": "",
+    "q": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "flour",
+    "note": "for dredging",
+    "q": 1,
+    "unit": "cup"
+   },
+   {
+    "item": "garlic",
+    "note": "smashed",
+    "q": 6,
+    "unit": "clove"
+   },
+   {
+    "item": "carrots",
+    "note": "peeled, small dice",
+    "q": 2,
+    "unit": ""
+   },
+   {
+    "item": "celery",
+    "note": "small dice",
+    "q": 2,
+    "unit": "stalk"
+   },
+   {
+    "item": "Vidalia onion",
+    "note": "small dice",
+    "q": 1,
+    "unit": ""
+   },
+   {
+    "item": "red wine",
+    "note": "",
+    "q": 1,
+    "unit": "cup"
+   },
+   {
+    "item": "chicken stock",
+    "note": "",
+    "q": 2,
+    "unit": "cup"
+   },
+   {
+    "item": "veal or beef stock",
+    "note": "",
+    "q": 2,
+    "unit": "cup"
+   },
+   {
+    "item": "water",
+    "note": "",
+    "q": 2,
+    "unit": "cup"
+   },
+   {
+    "item": "peeled plum tomatoes",
+    "note": "14.5 oz",
+    "q": 1,
+    "unit": "can"
+   },
+   {
+    "item": "Worcestershire sauce",
+    "note": "",
+    "q": 2,
+    "unit": "tbsp"
+   },
+   {
+    "item": "red potatoes",
+    "note": "medium, skin on, small dice",
+    "q": 6,
+    "unit": ""
+   },
+   {
+    "group": "Three-cheese polenta",
+    "item": "water",
+    "note": "",
+    "q": 4.5,
+    "unit": "cup"
+   },
+   {
+    "aisle": "Pantry",
+    "group": "Three-cheese polenta",
+    "item": "polenta",
+    "note": "finely ground",
+    "q": 1,
+    "unit": "cup"
+   },
+   {
+    "group": "Three-cheese polenta",
+    "item": "salt",
+    "note": "plus more to taste",
+    "q": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "group": "Three-cheese polenta",
+    "item": "Gruyère cheese",
+    "note": "shredded",
+    "q": 0.25,
+    "unit": "cup"
+   },
+   {
+    "group": "Three-cheese polenta",
+    "item": "Parmesan cheese",
+    "note": "shredded",
+    "q": 0.25,
+    "unit": "cup"
+   },
+   {
+    "group": "Three-cheese polenta",
+    "item": "Cheddar cheese",
+    "note": "mild",
+    "q": 0.25,
+    "unit": "cup"
+   },
+   {
+    "group": "Three-cheese polenta",
+    "item": "unsalted butter",
+    "note": "",
+    "q": 0.25,
+    "unit": "cup"
+   }
+  ],
+  "notes": "The polenta makes 6 servings.",
+  "occasions": [
+   "Sunday dinner"
+  ],
+  "prep": 20,
+  "servings": 4,
+  "source": "Gerry Garvin, Food Network",
+  "steps": [
+   "Heat the oven to 325°F. Warm the oil over medium-high in a large ovenproof pan.",
+   "Season the ribs with the salt, pepper, garlic salt and seasoned salt. Dredge in flour and shake off the extra.",
+   "Brown the ribs 2 to 3 minutes a side. Add the garlic, carrots, celery and onion for 3 minutes, then the wine, and simmer 5 minutes.",
+   "Add both stocks, the water, tomatoes and Worcestershire and bring to a simmer.",
+   "Cover and braise in the oven 2 hours. Add the potatoes, cover and cook 30 minutes more. Check now and then and top up with stock so it stays moist.",
+   "For the polenta, bring the water, polenta and ½ tsp salt to a boil, drop to medium-low and cook 25 to 30 minutes, whisking now and then.",
+   "Off the heat, stir in the cheeses and butter and season to taste. Serve the ribs on top."
+  ],
+  "title": "Short ribs of beef with three-cheese polenta",
+  "url": "https://www.foodnetwork.com/recipes/short-ribs-of-beef-recipe/index.html",
+  "id": "short-ribs-three-cheese-polenta"
+ },
+ {
+  "added": 1798552800000,
+  "cook": 375,
+  "course": "Soup",
+  "image": "photos/slow-cooker-chicken-tortellini-soup.jpg",
+  "ingredients": [
+   {
+    "item": "boneless chicken breast",
+    "note": "",
+    "q": 1.5,
+    "unit": "lb"
+   },
+   {
+    "item": "carrots",
+    "note": "medium, peeled, diced",
+    "q": 3,
+    "unit": ""
+   },
+   {
+    "item": "celery",
+    "note": "diced",
+    "q": 3,
+    "unit": "stalk"
+   },
+   {
+    "item": "onion",
+    "note": "medium, diced",
+    "q": 1,
+    "unit": ""
+   },
+   {
+    "item": "garlic",
+    "note": "minced",
+    "q": 3,
+    "unit": "clove"
+   },
+   {
+    "item": "chicken broth",
+    "note": "low-sodium",
+    "q": 6,
+    "unit": "cup"
+   },
+   {
+    "item": "water",
+    "note": "",
+    "q": 1,
+    "unit": "cup"
+   },
+   {
+    "aisle": "Baking and spices",
+    "item": "bay leaves",
+    "note": "",
+    "q": 2,
+    "unit": ""
+   },
+   {
+    "item": "Italian seasoning",
+    "note": "or more to taste",
+    "q": 1,
+    "unit": "tsp"
+   },
+   {
+    "aisle": "Dairy and eggs",
+    "item": "cheese tortellini",
+    "note": "",
+    "q": 2,
+    "unit": "cup"
+   },
+   {
+    "item": "fresh parsley",
+    "note": "chopped, optional",
+    "q": null,
+    "unit": ""
+   },
+   {
+    "item": "salt and black pepper",
+    "note": "to taste",
+    "q": null,
+    "unit": ""
+   }
+  ],
+  "notes": "",
+  "occasions": [
+   "Weeknight dinner"
+  ],
+  "prep": 5,
+  "servings": 6,
+  "source": "The Recipe Critic",
+  "steps": [
+   "Put everything except the tortellini, parsley, salt and pepper in the slow cooker.",
+   "Cook on low 6 hours.",
+   "Take out the chicken, shred or cube it, and put it back.",
+   "Add the tortellini and cook about 15 minutes, until tender.",
+   "Season, pull out the bay leaves and top with parsley."
+  ],
+  "title": "Slow cooker chicken tortellini soup",
+  "url": "https://therecipecritic.com/2015/11/slow-cooker-chicken-tortellini-soup/",
+  "id": "slow-cooker-chicken-tortellini-soup"
+ },
+ {
+  "added": 1798552800000,
+  "cook": 20,
+  "course": "Bread",
+  "image": "photos/southern-biscuits.jpg",
+  "ingredients": [
+   {
+    "item": "flour",
+    "note": "",
+    "q": 2,
+    "unit": "cup"
+   },
+   {
+    "item": "baking powder",
+    "note": "",
+    "q": 4,
+    "unit": "tsp"
+   },
+   {
+    "item": "baking soda",
+    "note": "",
+    "q": 0.25,
+    "unit": "tsp"
+   },
+   {
+    "item": "salt",
+    "note": "",
+    "q": 0.75,
+    "unit": "tsp"
+   },
+   {
+    "item": "butter",
+    "note": "",
+    "q": 2,
+    "unit": "tbsp"
+   },
+   {
+    "aisle": "Baking and spices",
+    "item": "shortening",
+    "note": "",
+    "q": 2,
+    "unit": "tbsp"
+   },
+   {
+    "aisle": "Dairy and eggs",
+    "item": "buttermilk",
+    "note": "chilled",
+    "q": 1,
+    "unit": "cup"
+   }
+  ],
+  "notes": "Makes a dozen, counted here as 12 servings.",
+  "occasions": [
+   "Sunday dinner"
+  ],
+  "prep": 20,
+  "servings": 12,
+  "source": "Alton Brown, Food Network",
+  "steps": [
+   "Heat the oven to 450°F.",
+   "Mix the dry ingredients. Rub in the butter and shortening with your fingertips until crumbly, moving fast so the fat stays cold.",
+   "Pour the cold buttermilk into a well in the middle and stir only until it comes together. The dough will be very sticky.",
+   "On a floured surface, dust the dough and fold it over itself 5 or 6 times. Pat to 1 inch thick and cut straight down with a 2-inch cutter.",
+   "Set the biscuits on a sheet so they just touch. Press the scraps together gently and cut again.",
+   "Bake 15 to 20 minutes, until tall and light gold."
+  ],
+  "title": "Southern biscuits",
+  "url": "https://www.foodnetwork.com/recipes/alton-brown/southern-biscuits-recipe/index.html",
+  "id": "southern-biscuits"
+ }
+]

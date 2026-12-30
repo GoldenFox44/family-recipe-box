@@ -391,6 +391,8 @@ const localG=()=>{let d;try{d=JSON.parse(localStorage.getItem(LS))}catch{}setG(d
 /* ---- shared recipes, saved in Firebase ---- */
 const FB=window.FIREBASE||{},CLOUD=/^[a-z0-9-]{4,40}$/.test(FB.projectId||'')&&/^[\w-]{20,}$/.test(FB.apiKey||'');
 const ROOT=`https://firestore.googleapis.com/v1/projects/${FB.projectId}/databases/(default)/documents/recipes`;
+// Shared recipes taken off the site. They stay in Firebase until they are deleted there.
+const REMOVED=new Set(['new-creamy-homemade-baked-mac-and-cheese-4u01']);
 let canAdd=CLOUD,base=[],extra=new Map(),lastPull=0;
 const str=(x,n)=>typeof x==='string'?x.slice(0,n):'',numb=(x,m)=>Number.isFinite(+x)&&+x>0?Math.min(+x,m):0,arr=(x,n)=>Array.isArray(x)?x.slice(0,n):[];
 // Anyone can add, so every shared recipe is checked field by field before it is shown.
@@ -403,7 +405,7 @@ function clean(id,raw){let d;try{d=JSON.parse(raw)}catch{return null}if(!d||type
 function merge(){const m=new Map(base.map(r=>[r.id,r]));for(const[k,v]of extra)m.set(k,v);recipes=[...m.values()];render()}
 async function call(url,o={}){const h={...(o.body?{'Content-Type':'application/json'}:{})};let r;try{r=await fetch(url,{...o,headers:h,cache:'no-store'})}catch{throw{code:'offline'}}if(!r.ok)throw{code:r.status};return r.status===204?null:r.json()}
 async function pull(){if(!CLOUD)return;lastPull=Date.now();const got=new Map();let page='';
- do{const j=await call(`${ROOT}?pageSize=300&key=${FB.apiKey}${page?'&pageToken='+encodeURIComponent(page):''}`);for(const d of j.documents||[]){const id=d.name.split('/').pop();if(!/^[a-z0-9-]{1,100}$/.test(id))continue;const r=clean(id,d.fields?.json?.stringValue);if(r)got.set(id,r)}page=j.nextPageToken||''}while(page&&got.size<3000);
+ do{const j=await call(`${ROOT}?pageSize=300&key=${FB.apiKey}${page?'&pageToken='+encodeURIComponent(page):''}`);for(const d of j.documents||[]){const id=d.name.split('/').pop();if(!/^[a-z0-9-]{1,100}$/.test(id)||REMOVED.has(id))continue;const r=clean(id,d.fields?.json?.stringValue);if(r)got.set(id,r)}page=j.nextPageToken||''}while(page&&got.size<3000);
  extra=got;merge()}
 const wrap=r=>JSON.stringify({fields:{title:{stringValue:(r.title||'Deleted').slice(0,200)},json:{stringValue:JSON.stringify(r)},added:{integerValue:String(Math.round(r.added||Date.now()))}}});
 async function put(id,doc){await call(`${ROOT}?documentId=${id}&key=${FB.apiKey}`,{method:'POST',body:wrap(doc)});extra.set(id,clean(id,JSON.stringify(doc)));merge()}
